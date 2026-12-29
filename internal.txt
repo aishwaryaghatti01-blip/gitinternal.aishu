@@ -1,1 +1,2 @@
 this is git internal
+local repository in bash
